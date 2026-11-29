@@ -16,7 +16,7 @@ answer is kept, the code is not.
 |---|---|---|
 | Shape | picked from the question (see "Pick the shape") and stated in one line | the user names one |
 | Logic demo file | `~/.claude/prototypes/<project>/<YYYY-MM-DD>-<slug>.html`, opened with `open`, never inside a repo | the user names a path |
-| `<project>` | the name of the git root folder, or of the current folder outside git | the user names one |
+| `<project>` | the name of the main repository's folder (inside a git worktree: the repository the worktree belongs to, the parent of `git rev-parse --path-format=absolute --git-common-dir`, never the worktree's own folder), or of the current folder outside git | the user names one |
 | UI variants | 3, on the existing route, behind `?variant=`; never more than 5 | the user asks for a number |
 | Sharing | not published; the file path is the result | the user asks to share a logic demo: a private page with the Artifact tool |
 | Language | the user's language for labels and text; Spanish means Chilean or neutral Spanish, never voseo | the user asks for another |
